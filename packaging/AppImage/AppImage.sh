@@ -14,7 +14,8 @@ export ICON=../brawlhalla-swz.png
 export OUTPATH=./dist
 export DEPLOY_OPENGL=0
 export DEPLOY_VULKAN=0
-export DEPLOY_DOTNET=1
+# Not needed as we use a self-contained build
+# export DEPLOY_DOTNET=1
 
 #Remove leftovers
 rm -rf AppDir dist
