@@ -8,7 +8,7 @@ Allows decompiling and recompiling the `.swz` files in Brawlhalla.
 dotnet run -- --decompile game.swz 119026080
 
 # Compile
-dotnet run -- --compile ./dump ./original.swz ./output.swz 119026080
+dotnet run -- --compile ./Dump ./original.swz ./output.swz 119026080
 ```
 
 ### Building
@@ -24,4 +24,5 @@ chmod +x *.sh
 ```
 
 ## Credits
-[barncastle](https://gist.github.com/barncastle/)
+[barncastle](https://gist.github.com/barncastle/a21b62df945445b38daf91ede021a3ec)
+[Anylinux-AppImages](https://github.com/pkgforge-dev/Anylinux-AppImages)
