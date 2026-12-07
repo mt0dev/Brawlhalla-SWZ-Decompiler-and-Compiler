@@ -1,0 +1,31 @@
+name: Build on Windows
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build on Windows
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v6
+
+      - name: Install .NET SDK via Chocolatey
+        shell: pwsh
+        run: |
+          choco install dotnet-10.0-sdk -y
+
+      - name: Restore NuGet Packages
+        run: dotnet restore Brawlhalla-SWZ-Decompiler-and-Compiler.csproj
+
+      - name: Build All Projects
+        run: dotnet build Brawlhalla-SWZ-Decompiler-and-Compiler.csproj -c Release
+
+      - name: Upload Artifacts
+        uses: actions/upload-artifact@v6
+        with:
+          name: Brawlhalla-SWZ-Decompiler-and-Compiler-Release
+          path: |
+            bin/Release/net10.0-windows
