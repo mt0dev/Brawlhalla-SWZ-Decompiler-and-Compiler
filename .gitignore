@@ -465,6 +465,9 @@ FodyWeavers.xsd
 wget-log*
 dotnet-install.sh
 
+Dump
+*.swz
+
 lib
 createdump
 

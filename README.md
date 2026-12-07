@@ -2,12 +2,12 @@
 
 Allows decompiling and recompiling the `.swz` files in Brawlhalla.
 
-### Usage
+### Usage (Non-interactive)
 ```
-# Decrypt non-interactively (key as last arg if it parses as uint)
+# Decrypt (decryption key as arg)
 dotnet run -- --decompile game.swz 119026080
 
-# Compile non-interactively
+# Compile
 dotnet run -- --compile ./dump ./original.swz ./output.swz 119026080
 ```
 

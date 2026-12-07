@@ -20,7 +20,7 @@ export DEPLOY_DOTNET=1
 rm -rf AppDir dist
 
 # ADD LIBRARIES
-wget --retry-connrefused -4 --tries=30 "$SHARUN" -O ./quick-sharun
+wget --retry-connrefused --tries=30 "$SHARUN" -O ./quick-sharun
 chmod +x ./quick-sharun
 
 # Point to your binaries
