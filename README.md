@@ -17,7 +17,7 @@ dotnet run -- --compile ./dump ./original.swz ./output.swz 119026080
 dotnet publish --configuration Release
 
 # AppImage
-dotnet publish --configuration Release --runtime linux-x64 --self-contained true -o ./packaging/AppImage
+dotnet publish --configuration Release --self-contained true -o ./packaging/AppImage
 cd packaging/AppImage
 chmod +x *.sh
 ./AppImage.sh
