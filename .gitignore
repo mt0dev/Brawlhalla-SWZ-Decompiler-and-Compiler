@@ -466,6 +466,23 @@ wget-log*
 dotnet-install.sh
 
 lib
+createdump
 
 # Kate
 *.kate-swp
+
+# AppImage
+AppDir/
+packaging/AppImage/Brawlhalla*
+packaging/AppImage/*json
+packaging/AppImage/*so
+packaging/AppImage/*dll
+
+dist/
+packaging/AppImage/dist
+
+appinfo
+quick-sharun
+
+*.AppImage
+*.zsync

@@ -8,8 +8,6 @@
     <AssemblyName>Brawlhalla-SWZ-Decompiler-and-Compiler</AssemblyName>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="DotNetZip">
-      <HintPath>lib/DotNetZip.dll</HintPath>
-    </Reference>
+    <PackageReference Include="DotNetZip" Version="1.16.0" />
   </ItemGroup>
 </Project>
