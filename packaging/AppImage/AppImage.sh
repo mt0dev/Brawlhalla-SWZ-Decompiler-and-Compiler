@@ -9,7 +9,7 @@ SHARUN="https://raw.githubusercontent.com/pkgforge-dev/Anylinux-AppImages/refs/h
 export ADD_HOOKS="self-updater.bg.hook"
 #export UPINFO="gh-releases-zsync|${GITHUB_REPOSITORY%/*}|${GITHUB_REPOSITORY#*/}|latest|*$ARCH.AppImage.zsync"
 export OUTNAME=Brawlhalla-SWZ-anylinux-"$ARCH".AppImage
-export DESKTOP=kanvaswebserver.desktop
+export DESKTOP=brawlhalla-swz.desktop
 export ICON=../brawlhalla-swz.png
 export OUTPATH=./dist
 export DEPLOY_OPENGL=0
@@ -20,7 +20,7 @@ export DEPLOY_DOTNET=1
 rm -rf AppDir dist
 
 # ADD LIBRARIES
-wget --retry-connrefused --tries=30 "$SHARUN" -O ./quick-sharun
+wget --retry-connrefused -4 --tries=30 "$SHARUN" -O ./quick-sharun
 chmod +x ./quick-sharun
 
 # Point to your binaries

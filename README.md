@@ -13,12 +13,12 @@ dotnet run -- --compile ./dump ./original.swz ./output.swz 119026080
 
 ### Building
 
-```
+```sh
 dotnet publish --configuration Release
 
 # AppImage
 dotnet publish --configuration Release --runtime linux-x64 --self-contained true -o ./packaging/AppImage
-cd AppImage
+cd packaging/AppImage
 chmod +x *.sh
 ./AppImage.sh
 ```
