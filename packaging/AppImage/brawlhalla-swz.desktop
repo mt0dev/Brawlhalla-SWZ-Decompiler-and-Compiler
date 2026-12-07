@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Brawlhalla SWZ
+Comment=Brawlhalla SWZ Decompiler and Compiler
+StartupWMClass=Brawlhalla-SWZ-Decompiler-and-Compiler
+Exec=Brawlhalla-SWZ-Decompiler-and-Compiler %f
+Terminal=true
+Icon=brawlhalla-swz
+Type=Application
+Categories=Development
